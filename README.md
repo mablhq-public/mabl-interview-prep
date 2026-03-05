@@ -11,6 +11,12 @@ This repo uses the same technologies as the interview project (Node, Express, Re
 
 ## Setup
 
+Clone the repo using your preferred approach. One typical way is 
+```bash
+git clone https://github.com/mablhq-public/mabl-interview-prep.git
+```
+
+Build and run the app.
 ```bash
 npm install
 npm run dev
